@@ -1,7 +1,5 @@
 # Ride pooling: greedy vs. optimal matching (MILP)
 
-[![tests](../../actions/workflows/tests.yml/badge.svg)](../../actions/workflows/tests.yml)
-
 M.Tech capstone project at IISc (CiSTUP), Bengaluru. **How many ride-hailing trips could share a vehicle en route,
 and how close does a simple greedy matcher come to the best possible matching?**
 
