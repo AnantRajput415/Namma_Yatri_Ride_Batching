@@ -1,0 +1,10 @@
+# tested versions (Python 3.12); osrm-bindings ships OSRM v26.10 binaries (no root/docker needed)
+numpy==2.5.0
+pandas==3.0.3
+pyarrow==24.0.0
+scipy==1.18.0
+h3==4.5.0
+requests==2.32.3
+osrm-bindings==26.10.0
+# MILP solver; full-size models need a Gurobi licence (GRB_LICENSE_FILE), else use --solver highs (SciPy)
+gurobipy==13.0.3
